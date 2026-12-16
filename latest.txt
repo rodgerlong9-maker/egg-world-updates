@@ -1,0 +1,4 @@
+build 29
+size 1580608
+url https://raw.githubusercontent.com/rodgerlong9-maker/egg-world-updates/main/firmware/egg_world_b29.bin
+sig 3046022100c1864f1419389e1fbf4c568412fa626553f87e89cb72cbd1ed1bb4ced739bb540221008a8f5f5dec82699c0695972b066149d54acf1c5520a1d79b748cfd33f1f3d8e9
