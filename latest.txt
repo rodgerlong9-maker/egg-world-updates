@@ -1,4 +1,4 @@
-build 45
-size 1688672
-url https://raw.githubusercontent.com/rodgerlong9-maker/egg-world-updates/main/firmware/egg_world_b45.bin
-sig 3045022065ba5e0a29e961510dba3463ce34988ee5c3cc2c2cb688316bb7ee5b45b12d7f022100f3ff3662c611810e3a96c04ecbc2329e6a763d7d890a8cc72979107f9cd8f925
+build 46
+size 1688736
+url https://raw.githubusercontent.com/rodgerlong9-maker/egg-world-updates/main/firmware/egg_world_b46.bin
+sig 304502200cb709994e619df964ae4c4f2ecfc36e420a131f3b420aa76914b8a51856578a022100a5bc37b9024b7883b8ee541c2b9042fd0b0e5205052e2eaaa77cc6399e495dcd
